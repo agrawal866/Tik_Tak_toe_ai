@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Two Player Setup</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header id="header">
+        <h1> Tik Tak Toe</h1>
+    </header>
+
+    <div id="content">
+        <input class="input" id="input1" type="text" placeholder="Name for X">
+        <input class="input" id="input2" type="text" placeholder="Name for O" style="margin-left: 10px;">
+    </div>
+    <div id="content">
+        <button id="btn-play" class="btn">Play</button>
+    </div>
+
+    <script>
+        const input1 = document.getElementById("input1");
+        const input2 = document.getElementById("input2");
+        const btnPlay = document.getElementById("btn-play");
+
+        input1.addEventListener("keydown", (e) => {
+            if (e.key === "Enter") {
+                input2.focus();
+            }
+        });
+
+        input2.addEventListener("keydown", (e) => {
+            if (e.key === "Enter") {
+                btnPlay.click();
+            }
+        });
+
+        btnPlay.addEventListener("click", () => {
+            localStorage.setItem("name1", input1.value || "Player 1");
+            localStorage.setItem("name2", input2.value || "Player 2");
+            localStorage.setItem("gameMode", "two-player");
+            window.location.href = 'Sub/home.html';
+        });
+    </script>
+</body>
+
+</html>

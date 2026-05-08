@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Toe Game</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .mode-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+        }
+
+
+        .mode-btn {
+            height: 70px;
+            width: 260px;
+            font-size: 24px;
+            border-radius: 15px;
+            background-color: #d4c6aa;
+            border: 1px solid #ccc;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .mode-btn:hover {
+            background-color: #c4b69a;
+        }
+    </style>
+</head>
+
+<body>
+    <header id="header">
+        <h1> Tik Tak Toe</h1>
+    </header>
+
+    <main class="main-container">
+        <div class="mode-container">
+            <button onclick="window.location.href='two_player_setup.html'" class="mode-btn">Two Player</button>
+            <button onclick="window.location.href='ai_setup.html'" class="mode-btn">VS AI</button>
+        </div>
+
+        <aside class="rules-section">
+            <h2>Rules:</h2>
+            <ul class="rules-list">
+                <li>Players take turns placing X and O on the 3×3 board.</li>
+                <li>The first player to make 3 marks in a row (horizontal, vertical, or diagonal) wins.</li>
+                <li>If all boxes are filled and no player gets 3 in a row, the game ends in a Draw.</li>
+            </ul>
+        </aside>
+    </main>
+</body>
+
+</html>

@@ -1,0 +1,73 @@
+body{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 28px;
+    background-color: #edecda;  
+}
+#header{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    height: 70px;
+    margin-bottom: 10px;
+}
+#grid {
+    justify-self: center;
+    position: relative;
+    width: max-content;
+}
+
+#winning-line {
+    position: absolute;
+    background-color: #ff4757;
+    z-index: 10;
+    box-shadow: 0 0 12px #ff4757;
+    border-radius: 5px;
+}
+
+.line-row { height: 5px; width: 100%; left: 0; }
+.line-row-1 { top: 16%; }
+.line-row-2 { top: 50%; }
+.line-row-3 { top: 84%; }
+
+.line-col { width: 5px; height: 100%; top: 0; }
+.line-col-1 { left: 16%; }
+.line-col-2 { left: 50%; }
+.line-col-3 { left: 84%; }
+
+.line-diag-1 { width: 100%; height: 5px; top: 50%; left: 0; transform: rotate(45deg); }
+.line-diag-2 { width: 100%; height: 5px; top: 50%; left: 0; transform: rotate(-45deg); }
+
+.row{ 
+    display: flex;
+    background-color: #e8cdf9;
+}
+
+.cln {
+    border: 1px solid black;
+    border-radius: 4px;
+    height: 60px;
+    width: 60px;
+    display: flex;
+    border-color: black;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;  
+}
+.names{
+    margin-bottom: 20px;
+    color: #522546;
+    justify-self: center;
+}
+
+#player1 {
+    margin-right: 15px;
+}
+#player2{
+    margin-left: 15px;
+}
+.turn{
+    color: #522546;
+    margin-top: 18px;
+    font-size: 20px;
+    justify-self: center;
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VS AI Setup</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header id="header">
+        <h1> VS AI</h1>
+    </header>
+
+    <div id="content" style="flex-direction: column;">
+        <input class="input" id="input1" type="text" placeholder="Your Name (X)" style="margin-bottom: 15px;">
+        <select id="difficulty" class="input" style="width: 153px;">
+            <option value="easy">Easy</option>
+            <option value="medium">Medium</option>
+            <option value="high" selected>High (Unbeatable)</option>
+        </select>
+    </div>
+    <div id="content">
+        <button id="btn-play" class="btn">Play</button>
+    </div>
+
+    <script>
+        const input1 = document.getElementById("input1");
+        const difficulty = document.getElementById("difficulty");
+        const btnPlay = document.getElementById("btn-play");
+
+        input1.addEventListener("keydown", (e) => {
+            if (e.key === "Enter") {
+                btnPlay.click();
+            }
+        });
+
+        btnPlay.addEventListener("click", () => {
+            localStorage.setItem("name1", input1.value || "Player");
+            localStorage.setItem("name2", "AI");
+            localStorage.setItem("gameMode", "vs-ai");
+            localStorage.setItem("aiDifficulty", difficulty.value);
+            window.location.href = 'Sub/home.html';
+        });
+    </script>
+</body>
+
+</html>
